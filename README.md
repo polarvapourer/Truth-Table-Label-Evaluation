@@ -31,6 +31,18 @@ The truth-table oracle does not prompt or grade with an LLM. It verifies logical
 
 ## Run
 
+### Windows executable
+
+Download [Truth-Table-Label-Evaluation.exe](https://github.com/polarvapourer/Truth-Table-Label-Evaluation/releases/download/v1.0.0/Truth-Table-Label-Evaluation.exe), or visit the [latest release](https://github.com/polarvapourer/Truth-Table-Label-Evaluation/releases/latest) to find the executable and release notes.
+
+Run the downloaded executable directly or from PowerShell:
+
+```powershell
+.\Truth-Table-Label-Evaluation.exe
+```
+
+### From source
+
 Create and activate a virtual environment, then install the local model:
 
 ```powershell
