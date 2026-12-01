@@ -18,3 +18,9 @@ Thumbs.db
 # Local run logs or exported results
 *.log
 results.json
+
+# PyInstaller build outputs
+build/
+dist/
+*.spec
+*.exe
