@@ -16,7 +16,7 @@ Running the program performs three passes across the same 10 questions:
 
 ## How it works
 
-The code separates three responsibilities:
+The program separates three responsibilities:
 
 - **[`truth_table.py`](truth_table.py)** evaluates formulas across all four truth assignments of `(P, Q)` and verifies that each question has one unique valid answer.
 - **[`questions.py`](questions.py)** defines the 10 propositional logic questions and their four candidate options in fixed order.
